@@ -1,0 +1,370 @@
+
+body{
+    background-image:url("images/more.jpg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    margin:0;
+    position: relative;
+    overflow: hidden;
+    
+    
+}
+
+.bg{
+   
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background-image:url("images/more.jpg.png");
+    background-size:contain;
+    background-position:center;
+    filter:blur(8px);
+    z-index:-1;
+}
+    
+
+  
+.welcome{
+    height: 100vh;
+    display: flex;
+    justify-content: center;   /* Left side */
+    align-items: center;           /* Center vertically */
+    padding-left: 100px; 
+
+}
+
+
+
+h1{
+    color:black;
+    font-size: 40px;
+    font-weight: bold;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.5);
+    font-family: Georgia,serif;
+    margin: 0;
+
+}
+
+
+form{
+    border:none;
+    padding: 20px 40px;
+    width: 250px;
+    background-color: rgba(255,255,255,0.9);
+    border-radius: 30px;
+    text-align: center;
+    box-shadow:1 8px 25px rgba(0,0,0,0,3);
+
+
+}
+
+input{
+    margin-bottom: 10px;
+
+}
+
+input[type="Submit"]{
+    background-color: green;
+    color: black;
+}
+
+.center-text{
+    position: absolute;
+    top: 50%;
+    left: 30%;
+    transform: translate(-50%, -50%);
+    color:black;
+    font-size: 80px;
+    font-weight: bold;
+    text-shadow: 3px 3px 8px black;
+    margin: 0;
+}
+.button {
+    position: absolute;
+    top: 60%;
+    left: 30%;
+    transform: translate(-50%, 0);
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #96762b;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    animation: pulse 1.5s infinite;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #8b6508;
+    transform: translate(-50%, 0) scale(1.1);
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(184, 134, 11, 0.6); }
+    70% { box-shadow: 0 0 0 15px rgba(184, 134, 11, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(184, 134, 11, 0); }
+}
+
+.btn {
+    display: block;
+    width: fit-content;
+    padding: 12px 30px;
+    margin-top: 20px 0 0 40px;
+    background: linear-gradient(135deg, #d4a017, #b8860b);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+    text-align: center;
+   
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #b8860b, #8b6508);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.home p{
+    padding-right: 20px;
+}
+
+
+.content ul {
+    display: inline-block;
+    text-align: left;
+    margin: 20px auto;
+    padding-left: 20px;
+    font-size: 40;
+    line-height: 1.8;
+}
+
+.register-btn {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+    margin-top: 10px;
+    padding: 14px 40px;
+    background: linear-gradient(135deg, #b8860b, #8b6508);
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    text-align: center;
+   
+}
+
+.register-btn:hover {
+    background: linear-gradient(135deg, #8b6508, #6b4e06);
+    transform: translateY(-3px);
+}
+
+.home{
+    display: flex;
+    justify-content: center;   /* Center horizontally */
+    align-items: center;       /* Center vertically */
+    min-height: 100vh;
+
+}
+input[type="Submit"]{
+    background-color:rgb(64, 68, 34);
+    color: rgb(192, 182, 182);
+}
+
+body{
+    position: relative;
+    overflow: hidden;
+}
+.sadya{
+    left: 20px;
+    bottom: 50px;
+    width: 350px;
+}
+
+.pookalam{ 
+    right: 20px;
+    bottom: 50px;
+    width: 430px;
+     
+}
+
+.content{
+    position: relative;
+    z-index: 1;
+    text-align: center
+}
+
+.content {
+    text-align: center;
+    padding-top: 40px;
+    padding-left: 10px;
+    justify-content: center;
+    align-items: center;
+   
+    
+}
+
+.content {
+    padding: 40px;
+}
+
+.register-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 100vh;
+    position: relative;
+    z-index: 1;
+    padding-top: 40px;
+}
+
+.register-content h1{
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.home {
+    padding-left: 10px;
+    padding-top: 0px;
+}
+
+.home h2,
+.home p {
+    text-align: center;
+    margin-left: 60;
+    margin-right: 200;
+    max-width: 500px;
+}
+
+
+.content ul{
+    display: inline-block;
+    text-align: left;
+    margin: 10px auto;
+    padding-left: 100px;
+    font-size: 33px;
+    line-height: 1.6;
+}
+
+.register-content form{
+    margin: 0 auto;
+}
+
+.home h2{
+    font-size: 40px;
+}
+
+.home p{
+    font-size: 20px;      /* Increase text size */
+    line-height: 1.6;
+    color: black;
+    max-width: 700px;
+    margin: 20px auto;
+    text-align: center;
+    font-weight: bold;
+}
+
+.home h2{
+    margin-top: -80px;
+}
+
+.home h2{
+    position: relative;
+    top: -80px;
+    text-align: center;
+}
+
+.summary-content p{
+    font-size: 32px;      /* Make the details larger */
+    line-height: 1.8;
+    font-weight: 500;
+}
+
+.summary-content strong{
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.summary-content h1{
+    font-size: 64px;
+    margin-bottom: 30px;
+}
+
+
+
+.content p{
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+.home h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.home h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.home p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: black;
+    max-width: 700px;
+    margin: 10px auto;
+    text-align: center;
+    font-weight: bold;
+}
+    
+.intro-box{
+    background-color: rgba(255,255,255,0.5);
+    max-width: 750px;
+    margin: -85px auto 30px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.home .btn {
+    display: block !important;
+    margin: 10px auto 0 auto !important;
+    text-align: center !important;
+}
+.content .btn{
+    display: block !important;
+    width: fit-content !important;
+    margin: 30px auto 0 auto !important;
+    text-align: center !important;
+    
+}
+
+.home.btn{
+    margin: 20px 0 0 80px !important;
+}

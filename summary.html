@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registration Summary</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="bg"></div>
+        <div class="content">
+            <h1> Registration Successful! 🎉</h1>
+            <div id="summary"></div>
+            <a href="home.html" class="btn">Back to Home</a>
+            
+
+        </div>
+        <script>
+            const params = new URLSearchParams(window.location.search);
+            document.getElementById("summary").innerHTML= `
+            <p><b>Name:</b> ${params.get("name")}</p>
+            <p><b>Age:</b> ${params.get("age")}</p>
+            <p><b>Gender:</b> ${params.get("gender")}</p>
+            <p><b>District:</b> ${params.get("district")}</p>
+            <p><b>Phone Number:</b> ${params.get("phone")}</p>
+            <p><b>Event Name:</b> ${params.get("eventname")}</p>
+            <p><b>Registration Date:</b> ${params.get("regdate")}</p>
+
+`;
+
+        </script>
+    </body>
+</html>
